@@ -11,9 +11,9 @@ public class ElementClick {
 		driver = new ChromeDriver();
 		driver.get("https://naveenautomationlabs.com/opencart/index.php?route=account/register");
 	
-		driver.findElement(By.name("agree")).click();
+		driver.findElement(By.name("agree....")).click();
 		
-		driver.findElement(By.linkText("Forgotten Password")).click();
+		driver.findElement(By.linkText("Forgotten Passwords")).click();
 		
 		
 		

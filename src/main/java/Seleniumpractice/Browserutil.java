@@ -20,7 +20,7 @@ public class Browserutil {
 	public WebDriver initDriver(String browsername) {
 		System.out.println("browser name :" + browsername);
 		switch (browsername.toLowerCase().trim()) {
-		case "chrome":
+		case "chrome...":
 			driver = new ChromeDriver();
 			break;
 		case "firefox":
